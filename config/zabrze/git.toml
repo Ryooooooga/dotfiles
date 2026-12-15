@@ -161,6 +161,20 @@ global = true
 context = '^git\s+\S+$'
 
 [[snippets]]
+name = "git qa"
+trigger = "qa"
+snippet = "rebase --abort"
+global = true
+context = '^git\s+\S+$'
+
+[[snippets]]
+name = "git qc"
+trigger = "qc"
+snippet = "rebase --continue"
+global = true
+context = '^git\s+\S+$'
+
+[[snippets]]
 name = "git qq"
 trigger = "qq"
 snippet = "rebase --autosquash"
