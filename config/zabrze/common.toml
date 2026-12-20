@@ -52,6 +52,12 @@ trigger = "view"
 snippet = "${EDITOR} -R"
 evaluate = true
 
+# claude
+[[snippets]]
+name = "c"
+trigger = "c"
+snippet = "claude"
+
 # cmake
 [[snippets]]
 name = "cmkb"
