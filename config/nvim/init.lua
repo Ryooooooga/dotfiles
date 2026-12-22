@@ -129,23 +129,6 @@ augroup MyFileType
     autocmd BufNewFile,BufRead .clang-format        set filetype=yaml
     autocmd BufNewFile,BufRead Brewfile             set filetype=ruby
 augroup END
-
-""" dein.vim """
-set runtimepath+=$XDG_DATA_HOME/dein/repos/github.com/Shougo/dein.vim
-
-if dein#load_state($XDG_DATA_HOME . '/dein')
-    call dein#begin($XDG_DATA_HOME . '/dein')
-
-    call dein#load_toml($XDG_CONFIG_HOME . '/nvim/dein.toml')
-
-    call dein#end()
-    call dein#save_state()
-endif
-
-filetype plugin indent on
-syntax enable
-
-if dein#check_install()
-    call dein#install()
-endif
 ]]
+
+require('plugins')

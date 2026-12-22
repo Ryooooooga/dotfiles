@@ -1,0 +1,98 @@
+{
+  "plugins": {
+    "barbar.nvim": {
+      "rev": "337ecfadb8bf005050990bf2f624dc4fc828dabd",
+      "src": "https://github.com/romgrk/barbar.nvim"
+    },
+    "coc-clangd": {
+      "rev": "b74294d526b7f3628c7de91cf936e04ad287a0f9",
+      "src": "https://github.com/clangd/coc-clangd"
+    },
+    "coc-pairs": {
+      "rev": "db77d41aaff24c7553df07a7bf27b3ba29fc24be",
+      "src": "https://github.com/neoclide/coc-pairs"
+    },
+    "coc.nvim": {
+      "rev": "6330c53bd77a855eecac720bee39093b71dafbe3",
+      "src": "https://github.com/neoclide/coc.nvim",
+      "version": "'release'"
+    },
+    "defx-git": {
+      "rev": "324552fc652ed09e14a45485945b2e52eb04cbdc",
+      "src": "https://github.com/kristijanhusak/defx-git"
+    },
+    "defx-icons": {
+      "rev": "82c3eb13bed83453d2361a72d4af7b52a74b2b93",
+      "src": "https://github.com/kristijanhusak/defx-icons"
+    },
+    "defx.nvim": {
+      "rev": "1b17dc334294ef0da74ffa5a05d425ffcaf39a3f",
+      "src": "https://github.com/Shougo/defx.nvim"
+    },
+    "editorconfig-vim": {
+      "rev": "c0227885a06b155d5aa5465e08b9800e8c939f70",
+      "src": "https://github.com/editorconfig/editorconfig-vim"
+    },
+    "fzf": {
+      "rev": "9438a918fbdefe05b1ead1fcfe598d906c3011f1",
+      "src": "https://github.com/junegunn/fzf"
+    },
+    "fzf-preview.vim": {
+      "rev": "61fe1af3dbe96c2d45efd5cec5e54634e397fbef",
+      "src": "https://github.com/yuki-yano/fzf-preview.vim",
+      "version": "'release/rpc'"
+    },
+    "nerdcommenter": {
+      "rev": "99b7a8dfa9dbb3a227b193c8909997ce85b3dbae",
+      "src": "https://github.com/preservim/nerdcommenter"
+    },
+    "nvim-scrollview": {
+      "rev": "ce007c654e6af5f9dc5a8c92ea300e623fface1a",
+      "src": "https://github.com/dstein64/nvim-scrollview"
+    },
+    "nvim-web-devicons": {
+      "rev": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b",
+      "src": "https://github.com/nvim-tree/nvim-web-devicons"
+    },
+    "toggleterm.nvim": {
+      "rev": "9a88eae817ef395952e08650b3283726786fb5fb",
+      "src": "https://github.com/akinsho/toggleterm.nvim"
+    },
+    "vim-airline": {
+      "rev": "8af6bbf5a8dbff52d480711b65afd6ef24895e0c",
+      "src": "https://github.com/vim-airline/vim-airline"
+    },
+    "vim-airline-themes": {
+      "rev": "77aab8c6cf7179ddb8a05741da7e358a86b2c3ab",
+      "src": "https://github.com/vim-airline/vim-airline-themes"
+    },
+    "vim-code-dark": {
+      "rev": "4624dc223bf574aa9a731c2383c579847303c380",
+      "src": "https://github.com/tomasiser/vim-code-dark"
+    },
+    "vim-expand-region": {
+      "rev": "966513543de0ddc2d673b5528a056269e7917276",
+      "src": "https://github.com/terryma/vim-expand-region"
+    },
+    "vim-fugitive": {
+      "rev": "3b753cf8c6a4dcde6edee8827d464ba9b8c4a6f0",
+      "src": "https://github.com/tpope/vim-fugitive"
+    },
+    "vim-gitgutter": {
+      "rev": "90b75207bd9b55d8ac4af15f72b4e935462014d0",
+      "src": "https://github.com/airblade/vim-gitgutter"
+    },
+    "vim-highlightedyank": {
+      "rev": "285a61425e79742997bbde76a91be6189bc988fb",
+      "src": "https://github.com/machakann/vim-highlightedyank"
+    },
+    "vim-json": {
+      "rev": "3727f089410e23ae113be6222e8a08dd2613ecf2",
+      "src": "https://github.com/elzr/vim-json"
+    },
+    "vim-surround": {
+      "rev": "3d188ed2113431cf8dac77be61b842acb64433d9",
+      "src": "https://github.com/tpope/vim-surround"
+    }
+  }
+}
