@@ -1,0 +1,9 @@
+theme = "github_dark"
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[keys.normal]
+";" = "command_mode"
