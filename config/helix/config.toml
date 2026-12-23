@@ -16,5 +16,28 @@ tab = "all"
 
 [editor.file-picker]
 hidden = false
+
 [keys.normal]
 ";" = "command_mode"
+"C-a" = "goto_first_nonwhitespace"
+"C-e" = "goto_line_end"
+"+" = "increment"
+"-" = "decrement"
+"C-\\" = "vsplit"
+"C-4" = "vsplit" # wezterm sends C-\ as C-4
+"C-_" = "hsplit"
+"C-7" = "hsplit" # wezterm sends C-_ as C-7
+"C-o" = "file_explorer"
+"C-p" = "file_picker"
+
+[keys.insert]
+"C-a" = "goto_first_nonwhitespace"
+"C-e" = "goto_line_end_newline"
+"S-tab" = "unindent"
+
+[keys.select]
+";" = "command_mode"
+"C-a" = "goto_first_nonwhitespace"
+"C-e" = "goto_line_end"
+"+" = "increment"
+"-" = "decrement"
