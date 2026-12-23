@@ -14,6 +14,7 @@ export default defineConfig({
     },
     {
       name: "Ryooooooga/zabrze",
+      tag: "v0.8.0-pre.1",
       async onDownload({ bin: { zabrze }, $ }) {
         await $`${zabrze} init --bind-keys >zabrze.zsh`;
       },

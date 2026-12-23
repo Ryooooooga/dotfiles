@@ -1,3 +1,9 @@
+[global]
+prefixes = [
+  '^sudo\s',
+  '^git\s+exec\s',
+]
+
 [[snippets]]
 name = "--"
 trigger = "--"
