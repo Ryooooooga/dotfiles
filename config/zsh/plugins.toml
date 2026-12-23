@@ -49,8 +49,10 @@ bindkey "^[[B" history-substring-search-down # arrow-down
 """
 profiles = ["plugins"]
 [plugins.mise]
+# Use -c to defer `mise activate` itself: its output embeds the current PATH,
+# so running it eagerly would drop paths added later.
 inline = """
-zsh-defer -a -t0.01 eval "$(mise activate zsh)"
+zsh-defer -a -t0.01 -c 'eval "$(mise activate zsh)"'
 """
 profiles = ["plugins"]
 
