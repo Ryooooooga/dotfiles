@@ -36,4 +36,18 @@ config.colors = {
   },
 }
 
+-- Disable Ctrl -/+ font resizing so the keys reach terminal apps (Cmd -/+ still works)
+config.keys = {
+  { key = '-', mods = 'CTRL', action = wezterm.action.DisableDefaultAssignment },
+  { key = '-', mods = 'SHIFT|CTRL', action = wezterm.action.DisableDefaultAssignment },
+  { key = '_', mods = 'CTRL', action = wezterm.action.DisableDefaultAssignment },
+  { key = '_', mods = 'SHIFT|CTRL', action = wezterm.action.DisableDefaultAssignment },
+  { key = '=', mods = 'CTRL', action = wezterm.action.DisableDefaultAssignment },
+  { key = '=', mods = 'SHIFT|CTRL', action = wezterm.action.DisableDefaultAssignment },
+  { key = '+', mods = 'CTRL', action = wezterm.action.DisableDefaultAssignment },
+  { key = '+', mods = 'SHIFT|CTRL', action = wezterm.action.DisableDefaultAssignment },
+  { key = ';', mods = 'CTRL', action = wezterm.action.DisableDefaultAssignment },
+  { key = ';', mods = 'SHIFT|CTRL', action = wezterm.action.DisableDefaultAssignment },
+}
+
 return config
